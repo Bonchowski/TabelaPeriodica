@@ -1,0 +1,45 @@
+* {box-sizing: border-box;
+margin: 0;}
+
+table{ width: 90%;
+    height: 100vh;
+    margin: auto;}
+
+td{width: 5%;
+height: 8vh;}
+
+.border {border: solid;
+text-align: center;}
+
+div{
+    text-align: left;
+}
+
+.naometais {background-color: #77b959;}
+
+.gasesnobres {background-color: #577bbd;}
+
+.metaisalcalinos {background-color: rgb(235, 177, 71);}
+
+.metaisalcalinos-terrosos {background-color: #dae640;}
+
+.semimetais {background-color: rgb(27, 108, 179);}
+
+.outrosmetais {background-color: #70819d;}
+
+.halogenios {background-color: #89CFF0;}
+
+.actinideos {background-color: #c75ab5;}
+
+.metaisdetransicao {background-color: #df5fa5;}
+
+.lantanideos{background-color: #47aad8;}
+
+.legenda{
+    text-align: center;
+    font-size: large;
+}
+
+.numero{
+    text-align: center;
+}
